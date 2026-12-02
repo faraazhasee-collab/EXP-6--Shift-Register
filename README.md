@@ -83,6 +83,7 @@ The design was compiled and simulated using Synopsys VCS, and the functionality 
 
 ## Output
 
+<img width="1920" height="1080" alt="EXPERIMENT 6" src="https://github.com/user-attachments/assets/3757351d-cac6-420d-a320-abf97f3a562f" />
 
 
 ## Viva-Voce Questions
@@ -108,4 +109,3 @@ The design was compiled and simulated using Synopsys VCS, and the functionality 
 ## Result
 
 Thus, the 4-bit Serial-In Parallel-Out Shift Register was designed, implemented using Verilog HDL, successfully simulated using Synopsys VCS, and verified using Synopsys DVE.
-
